@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qrcode.rsps1008.space/sitemap.xml
